@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    background-color: #f0f0f0;
+    min-height: 500vh;
+}
+
+#glass-container {
+    position: fixed;
+    left: 20%;
+    top: 40%;
+    transform: translate(0%, -50%);
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+#glass-cup, #filled-glass-cup {
+    opacity: 10%;
+    position: relative;
+    width: 120px;
+    height: auto;
+}
+
+#filled-glass-cup {
+    position: absolute;
+    left: 0;
+    top: 0;
+    clip-path: inset(100% 0 0 0);
+    transition: clip-path 0.1s linear;
+}
+
+#glass-cup, #filled-glass-cup {
+    transition: transform 0.1s linear;   
+}
+
+#welcome {
+    opacity: 0;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 2rem;
+    color: #333;
+    white-space: nowrap;
+    transition: opacity 0.3s ease;
+}

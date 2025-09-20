@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Table Reservation</title>
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="tables-container">
+            <h1>Reserve a Table</h1>
+            <div class="tables">
+                <div class="table" id="table1">Table 1</div>
+                <div class="table" id="table2">Table 2</div>
+                <div class="table" id="table3">Table 3</div>
+                <div class="table" id="table4">Table 4</div>
+                <div class="table" id="table5">Table 5</div>
+            </div>
+            <button id="reserveBtn" class="reserve-button" style="display: none;">Reserve Table Now</button>
+        </div>
+
+        <div class="cal" role="application" aria-label="September calendar">
+            <h2>September</h2>
+            <table>
+                <thead>
+                    <tr><th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th></tr>
+                </thead>
+                <tbody id="tb"></tbody>
+            </table>
+        </div>
+    </div>
+
+    
+    <script src="script.js"></script>
+</body>
+
+</html>
